@@ -1,0 +1,141 @@
+/* General Styling */
+
+body {
+
+  font-family: "Segoe UI", sans-serif;
+
+  background-color: #fff0f5;
+
+  margin: 0;
+
+  padding: 0;
+
+  text-align: center;
+
+}
+
+header {
+
+  background: linear-gradient(to right, #ff69b4, #ff1493);
+
+  padding: 20px;
+
+  color: white;
+
+  border-bottom-left-radius: 30px;
+
+  border-bottom-right-radius: 30px;
+
+}
+
+h1 {
+
+  margin: 0;
+
+}
+
+.profile {
+
+  margin: 20px 0;
+
+}
+
+.profile-img {
+
+  width: 220px;
+
+  border-radius: 50%;
+
+  border: 5px solid #ff69b4;
+
+}
+
+/* Box Sections */
+
+.box {
+
+  width: 80%;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+
+  font-size: 18px;
+
+  line-height: 1.6;
+
+}
+
+/* Different Colors for Sections */
+
+.about {
+
+  background-color: #ffe4e1;
+
+}
+
+.skills {
+
+  background-color: #e6e6fa;
+
+}
+
+.certificate {
+
+  background-color: #fafad2;
+
+}
+
+.education {
+
+  background-color: #d1f0f6;
+
+}
+
+.contact {
+
+  background-color: #c1f7d5;
+
+}
+
+/* Skills Styling */
+
+.skills ul {
+
+  list-style: none;
+
+  padding: 0;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  color: #4b0082;
+
+}
+
+.skills li {
+
+  margin: 10px 0;
+
+}
+
+footer {
+
+  background-color: #ffb6c1;
+
+  padding: 10px;
+
+  margin-top: 20px;
+
+  border-top-left-radius: 30px;
+
+  border-top-right-radius: 30px;
+
+  font-weight: bold;
+
+}
